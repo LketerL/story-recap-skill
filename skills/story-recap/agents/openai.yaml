@@ -1,0 +1,4 @@
+interface:
+  display_name: "前文复习"
+  short_description: "续写前回看相关原文，找回停笔处，分清相近设定和不同版本"
+  default_prompt: "用 $story-recap 回顾我上次写到哪里，指出一个最容易和旧稿混淆的细节并附上出处。"
